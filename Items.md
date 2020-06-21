@@ -24,3 +24,10 @@
 <br>
   Homi
 </details>
+<details>
+<summary><b>Miscellaneous</b></summary>
+<br>
+  Salt
+<br>
+  Rice
+</details>
