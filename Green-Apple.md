@@ -1,2 +1,1 @@
-# Green Apple
 The green apple are a food item. They are identical to the vanilla [Red Apple](https://minecraft.gamepedia.com/Apple), just green. Green apples drop from birch leaves in the exact same way as red apples drop from oak and dark oak leaves.
