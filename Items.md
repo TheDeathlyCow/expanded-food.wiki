@@ -1,7 +1,7 @@
 <details>
 <summary><b>Food</b></summary>
 <br>
-  [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)
+[Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)
 <br>
   Apple Pie
 <br>
