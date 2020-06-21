@@ -1,21 +1,21 @@
 <details>
 <summary>Food</summary>
 <br>
-* Green Apple
+Green Apple
 <br>
-* Apple Pie
+Apple Pie
 <br>
-* Caramel
+Caramel
 <br>
-* Caramel Apple
+Caramel Apple
 <br>
-* Rice Bowl
+Rice Bowl
 <br>
-* Salmon Sushi
+Salmon Sushi
 <br>
-* Chicken Sushi
+Chicken Sushi
 <br>
-* Calamari
+Calamari
 <br>
-* Gas Station Sushi
+Gas Station Sushi
 </details>
