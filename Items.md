@@ -20,7 +20,7 @@
   Gas Station Sushi
 </details>
 <details>
-<summary>**Tools**</summary>
+<summary><b>Tools</b></summary>
 <br>
   Homi
 </details>
