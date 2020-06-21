@@ -1,6 +1,6 @@
 Welcome to the better-food wiki!
 
-Links:
-Items
-Blocks
-Features
+**Links:**
+* 
+* Blocks
+* Features
