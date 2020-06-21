@@ -1,13 +1,21 @@
 <details>
 <summary>Food</summary>
 <br>
-Green Apple
-Apple Pie
-Caramel
-Caramel Apple
-Rice Bowl
-Salmon Sushi
-Chicken Sushi
-Calamari
-Gas Station Sushi
+* Green Apple
+<br>
+* Apple Pie
+<br>
+* Caramel
+<br>
+* Caramel Apple
+<br>
+* Rice Bowl
+<br>
+* Salmon Sushi
+<br>
+* Chicken Sushi
+<br>
+* Calamari
+<br>
+* Gas Station Sushi
 </details>
