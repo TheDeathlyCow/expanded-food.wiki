@@ -2,5 +2,5 @@ Welcome to the better-food wiki!
 
 **Links:**
 * [Items](https://github.com/TheDeathlyCow/better-food/wiki/Items)
-* Blocks
+* [Blocks](https://github.com/TheDeathlyCow/better-food/wiki/Blocks)
 * Features
