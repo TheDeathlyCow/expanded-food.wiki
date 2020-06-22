@@ -1,4 +1,4 @@
-The rice bowl is a food item that provides 8 hunger and 0.5 saturation. It returns a bowl when eaten. It is used in a variety of crafting recipies, especially [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi). It is crafted from 4 [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice).
+The rice bowl is a food item that provides 8 hunger and 0.5 saturation. It returns a bowl when eaten. It is used in a variety of crafting recipies, especially [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi). It is crafted using 4 [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice).
 
 ### Crafting
 Sushi has the following shaped crafting recipe:<br>
