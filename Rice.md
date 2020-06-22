@@ -1,0 +1,1 @@
+Rice is a seed that is used to plant [Rice Plants](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Plant). It is used to craft the [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl).
