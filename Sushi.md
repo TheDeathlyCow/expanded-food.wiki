@@ -10,4 +10,4 @@ All sushi variants that their base ingredient are as follows:
 A crafting recipe of sushi:<br>
 [![Image from Gyazo](https://i.gyazo.com/d458624dded441175ae37bb8ddf332db.png)](https://gyazo.com/d458624dded441175ae37bb8ddf332db)
 
-![Presenting to the emergency room](https://pbs.twimg.com/media/EI9NnrSWsAAgoEe.jpg)
+[![Image from Gyazo](https://i.gyazo.com/9891ff90e38c6fb3969b3b1840c168ff.png)](https://gyazo.com/9891ff90e38c6fb3969b3b1840c168ff)
