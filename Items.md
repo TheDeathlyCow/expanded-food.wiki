@@ -3,7 +3,7 @@
 * [Apple Pie](https://github.com/TheDeathlyCow/better-food/wiki/Apple-pie)
 * [Caramel](https://github.com/TheDeathlyCow/better-food/wiki/Caramel)
 * [Caramel Apple](https://github.com/TheDeathlyCow/better-food/wiki/Caramel-Apple)
-* Rice Bowl
+* [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl)
 * Salmon Sushi
 * Chicken Sushi
 * Calamari Sushi
