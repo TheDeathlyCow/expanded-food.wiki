@@ -1,4 +1,4 @@
-The homi is a hoe-like tool used to create the [Paddy](https://github.com/TheDeathlyCow/better-food/wiki/Paddy). It comes in wooden, stone, iron, diamond, and gold variants. Paddies can only be created with at least one block of water above them.
+The homi is a hoe-like tool used to till dirt and create the [Paddy](https://github.com/TheDeathlyCow/better-food/wiki/Paddy). It comes in wooden, stone, iron, diamond, and gold variants. Paddies can only be created with at least one block of water above them.
 
 ### Crafting
 The iron homi has the following shaped crafting recipe:<br>
