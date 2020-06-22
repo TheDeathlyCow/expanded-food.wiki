@@ -1,5 +1,5 @@
 # [Items](https://github.com/TheDeathlyCow/better-food/wiki/Items)
-Food
+## Food
 > [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)<br>
 > [Apple Pie](https://github.com/TheDeathlyCow/better-food/wiki/Apple-pie)<br>
 > [Caramel](https://github.com/TheDeathlyCow/better-food/wiki/Caramel)<br>
@@ -7,8 +7,8 @@ Food
 > [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl)<br>
 > [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)<br>
 > [Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)<br>
-Tools<br>
+## Tools<br>
 > [Homi](https://github.com/TheDeathlyCow/better-food/wiki/Homi)<br>
-Miscellaneous<br>
+## Miscellaneous<br>
 > [Salt](https://github.com/TheDeathlyCow/better-food/wiki/Salt)<br>
 > [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)<br>
