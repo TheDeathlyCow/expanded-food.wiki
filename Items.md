@@ -10,4 +10,4 @@
 * Homi
 ## Miscellaneous
 * Salt
-* Rice
+* [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)
