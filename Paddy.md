@@ -1,0 +1,1 @@
+The paddy is a farmland block for the [Rice Plant](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Plant). It can only be placed when a block of water is above it.
