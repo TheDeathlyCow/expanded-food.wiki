@@ -1,0 +1,1 @@
+The caramel apple is a food item that provides 4 hunger, no saturation, and speed 2 for 10 seconds.
