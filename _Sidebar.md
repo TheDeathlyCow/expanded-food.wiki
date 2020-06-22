@@ -1,14 +1,14 @@
 # [Items](https://github.com/TheDeathlyCow/better-food/wiki/Items)
 > Food
->> [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)
->> [Apple Pie](https://github.com/TheDeathlyCow/better-food/wiki/Apple-pie)
->> [Caramel](https://github.com/TheDeathlyCow/better-food/wiki/Caramel)
->> [Caramel Apple](https://github.com/TheDeathlyCow/better-food/wiki/Caramel-Apple)
->> [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl)
->> [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)
->> [Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)
-> Tools
->> [Homi](https://github.com/TheDeathlyCow/better-food/wiki/Homi)
-> Miscellaneous
->> [Salt](https://github.com/TheDeathlyCow/better-food/wiki/Salt)
->> [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)
+>> [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)<br>
+>> [Apple Pie](https://github.com/TheDeathlyCow/better-food/wiki/Apple-pie)<br>
+>> [Caramel](https://github.com/TheDeathlyCow/better-food/wiki/Caramel)<br>
+>> [Caramel Apple](https://github.com/TheDeathlyCow/better-food/wiki/Caramel-Apple)<br>
+>> [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl)<br>
+>> [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)<br>
+>> [Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)<br>
+> Tools<br>
+>> [Homi](https://github.com/TheDeathlyCow/better-food/wiki/Homi)<br>
+> Miscellaneous<br>
+>> [Salt](https://github.com/TheDeathlyCow/better-food/wiki/Salt)<br>
+>> [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)<br>
