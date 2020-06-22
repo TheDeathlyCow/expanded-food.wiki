@@ -2,4 +2,7 @@ There are a number of different forms of sushi. All follow the same shapeless cr
 
 ### Variants
 All sushi variants that their base ingredient are as follows:
-* <b>Salmon Sushi</b> -- raw salmon
+* <b>Salmon Sushi</b> - [Raw Salmon](https://minecraft.gamepedia.com/Raw_Salmon)
+* <b>Chicken Sushi</b> - [Cooked Chicken](https://minecraft.gamepedia.com/Cooked_Chicken)
+* <b>Calamari Sushi</b> - [Raw Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Calamari)
+* <b>Gas Station Sushi</b> - [Rotten Flesh](https://github.com/TheDeathlyCow/better-food/wiki/Calamari)
