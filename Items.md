@@ -7,7 +7,7 @@
 * [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)
 * [Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)
 ## Tools
-* Homi
+* [Homi](https://github.com/TheDeathlyCow/better-food/wiki/Homi)
 ## Miscellaneous
-* Salt
+* [Salt](https://github.com/TheDeathlyCow/better-food/wiki/Salt)
 * [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)
