@@ -12,10 +12,9 @@
 ## Miscellaneous<br>
 > [Salt](https://github.com/TheDeathlyCow/better-food/wiki/Salt)<br>
 > [Rice](https://github.com/TheDeathlyCow/better-food/wiki/Rice)<br>
-
-# [Blocks](https://github.com/TheDeathlyCow/better-food/wiki/Blocks)
-## Blocks
-> [Paddy]((https://github.com/TheDeathlyCow/better-food/wiki/Paddy)
-> [Salt Deposit]((https://github.com/TheDeathlyCow/better-food/wiki/Salt-Deposit)
-## Crops
-> [Rice Plant]((https://github.com/TheDeathlyCow/better-food/wiki/Rice-Plant)
+# [Blocks](https://github.com/TheDeathlyCow/better-food/wiki/Blocks)<br>
+## Blocks<br>
+> [Paddy](https://github.com/TheDeathlyCow/better-food/wiki/Paddy)<br>
+> [Salt Deposit](https://github.com/TheDeathlyCow/better-food/wiki/Salt-Deposit)<br>
+## Crops<br>
+> [Rice Plant](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Plant)<br>
