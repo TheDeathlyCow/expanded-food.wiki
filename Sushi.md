@@ -9,5 +9,6 @@ All sushi variants that their base ingredient are as follows:
 
 Example crafting recipie of calamari sushi:<br>
 [![Image from Gyazo](https://i.gyazo.com/d458624dded441175ae37bb8ddf332db.png)](https://gyazo.com/d458624dded441175ae37bb8ddf332db)
-
+<br>
+Don't eat gas station sushi folks.
 [![Image from Gyazo](https://i.gyazo.com/9891ff90e38c6fb3969b3b1840c168ff.png)](https://gyazo.com/9891ff90e38c6fb3969b3b1840c168ff)
