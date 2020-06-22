@@ -6,3 +6,6 @@ All sushi variants that their base ingredient are as follows:
 * <b>Chicken Sushi</b> - [Cooked Chicken](https://minecraft.gamepedia.com/Cooked_Chicken)
 * <b>Calamari Sushi</b> - [Raw Calamari](https://github.com/TheDeathlyCow/better-food/wiki/Calamari)
 * <b>Gas Station Sushi</b> - [Rotten Flesh](https://github.com/TheDeathlyCow/better-food/wiki/Calamari)
+
+A crafting recipe of sushi:<br>
+[![Image from Gyazo](https://i.gyazo.com/d458624dded441175ae37bb8ddf332db.png)](https://gyazo.com/d458624dded441175ae37bb8ddf332db)
