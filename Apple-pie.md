@@ -1,0 +1,1 @@
+The apple pie is a food item, identical in function to the vanilla [Pumpkin Pie](https://minecraft.gamepedia.com/Pumpkin_Pie). It is crafted by combining a [Red Apple](https://minecraft.gamepedia.com/Apple), a [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple), sugar, and an egg in a shapeless crafting recipe.
