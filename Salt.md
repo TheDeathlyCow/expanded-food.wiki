@@ -1,0 +1,1 @@
+Salt is a miscellaneous crafting item that drops from [Salt Deposits](https://github.com/TheDeathlyCow/better-food/wiki/Salt-Deposit).
