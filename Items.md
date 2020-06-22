@@ -4,6 +4,7 @@
 * [Caramel](https://github.com/TheDeathlyCow/better-food/wiki/Caramel)
 * [Caramel Apple](https://github.com/TheDeathlyCow/better-food/wiki/Caramel-Apple)
 * [Rice Bowl](https://github.com/TheDeathlyCow/better-food/wiki/Rice-Bowl)
+* [Sushi](https://github.com/TheDeathlyCow/better-food/wiki/Sushi)
 * Salmon Sushi
 * Chicken Sushi
 * Calamari Sushi
