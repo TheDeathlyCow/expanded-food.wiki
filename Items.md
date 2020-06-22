@@ -1,6 +1,6 @@
 ## Food
 * [Green Apple](https://github.com/TheDeathlyCow/better-food/wiki/Green-Apple)
-* Apple Pie
+* [Apple Pie](https://github.com/TheDeathlyCow/better-food/wiki/Apple-pie)
 * Caramel
 * Caramel Apple
 * Rice Bowl
